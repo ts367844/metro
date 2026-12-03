@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import 'leaflet/dist/leaflet.css';
+
+@layer base {
+  html.dark body {
+    background: radial-gradient(circle at top left, rgba(123, 44, 191, 0.16), transparent 42%),
+      radial-gradient(circle at top right, rgba(0, 150, 199, 0.14), transparent 42%),
+      #09090b;
+    color: #f4f4f5;
+  }
+
+  html:not(.dark) body {
+    background: radial-gradient(circle at top left, rgba(123, 44, 191, 0.08), transparent 45%),
+      radial-gradient(circle at top right, rgba(0, 150, 199, 0.08), transparent 45%),
+      #f4f5f8;
+    color: #18181b;
+  }
+}
+
+.metro-accent-bar {
+  background: linear-gradient(90deg, #7b2cbf 0%, #0096c7 50%, #e83e8c 100%);
+}
+
+/* Day Mode (Light) adaptive surface & contrast design */
+html:not(.dark) .bg-zinc-950,
+html:not(.dark) .bg-zinc-950\/80 {
+  background-color: #f8fafc !important;
+}
+
+html:not(.dark) .bg-zinc-900,
+html:not(.dark) .bg-zinc-900\/80,
+html:not(.dark) .bg-zinc-900\/70 {
+  background-color: #ffffff !important;
+  box-shadow: 0 4px 20px -4px rgba(24, 24, 27, 0.07);
+}
+
+html:not(.dark) .bg-zinc-800,
+html:not(.dark) .bg-zinc-800\/80 {
+  background-color: #eef2f6 !important;
+  color: #18181b !important;
+}
+
+html:not(.dark) .border-zinc-800,
+html:not(.dark) .border-zinc-800\/80,
+html:not(.dark) .border-zinc-700,
+html:not(.dark) .border-zinc-700\/80 {
+  border-color: #e2e8f0 !important;
+}
+
+html:not(.dark) .text-white {
+  color: #18181b !important;
+}
+
+html:not(.dark) .text-zinc-100,
+html:not(.dark) .text-zinc-200 {
+  color: #27272a !important;
+}
+
+html:not(.dark) .text-zinc-300 {
+  color: #3f3f46 !important;
+}
+
+html:not(.dark) .text-zinc-400,
+html:not(.dark) .text-zinc-500 {
+  color: #52525b !important;
+}
+
+/* Keep white text inside vibrant gradient & solid accent buttons in Day Mode */
+html:not(.dark) .bg-purple-600,
+html:not(.dark) .bg-purple-700,
+html:not(.dark) .bg-emerald-600,
+html:not(.dark) .bg-emerald-700,
+html:not(.dark) .bg-rose-600,
+html:not(.dark) .bg-rose-700,
+html:not(.dark) .bg-gradient-to-r,
+html:not(.dark) .bg-gradient-to-br {
+  color: #ffffff !important;
+}
+
+html:not(.dark) .text-emerald-400,
+html:not(.dark) .text-emerald-300 {
+  color: #047857 !important;
+}
+
+html:not(.dark) .text-purple-300,
+html:not(.dark) .text-purple-200 {
+  color: #6d28d9 !important;
+}
+
+html:not(.dark) .text-amber-200,
+html:not(.dark) .text-amber-300 {
+  color: #92400e !important;
+}
+
+html:not(.dark) .bg-amber-950\/30 {
+  background-color: #fef3c7 !important;
+}
+
+html:not(.dark) .bg-emerald-950\/30,
+html:not(.dark) .bg-emerald-950\/80,
+html:not(.dark) .bg-emerald-950 {
+  background-color: #d1fae5 !important;
+}
+
+html:not(.dark) .bg-purple-950\/20,
+html:not(.dark) .bg-purple-950\/30,
+html:not(.dark) .bg-purple-950 {
+  background-color: #ede9fe !important;
+}
+
+html:not(.dark) .bg-rose-950\/30,
+html:not(.dark) .bg-rose-950\/40,
+html:not(.dark) .bg-rose-950\/50 {
+  background-color: #ffe4e6 !important;
+}
+
+html:not(.dark) .text-rose-200 {
+  color: #9f1239 !important;
+}
