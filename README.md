@@ -1,7 +1,7 @@
 # MetroVoice Pune
 
-**MetroVoice Pune** is an offline-first, hands-free voice commuter assistant built for Pune Metro (Maha-Metro and PMRDA Line 3) in English, Marathi, and Hindi.  
-It combines instant voice-driven route planning, fare comparison, live crowd/traffic updates, last-mile auto/PMPML estimates, and station food booking across a responsive Day/Night web app and Express API.  
+**MetroVoice Pune** is an offline-fir st, hands-free voice commuter assistant built for Pune Metro (Maha-Metro and PMRDA Line 3) in English, Marathi, and Hindi.  
+It combines instant voice-driven route planning, fare comparison, live crowd/traffic updates, last-mile auto/PMPML estimates, and station food booking across a responsive Day/Night web app and Express the API.  
 Designed for crowded commutes and zero-signal underground tunnels, it ensures every commuter can navigate Pune Metro effortlessly with voice or touch.
 
 ---
